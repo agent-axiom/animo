@@ -1,0 +1,7 @@
+.idea/
+.worktrees/
+target/
+var/models/
+var/audio/
+.env
+*.log
