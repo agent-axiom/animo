@@ -1,0 +1,7 @@
+target/
+.git/
+.idea/
+.worktrees/
+var/models/
+var/audio/
+lcov.info

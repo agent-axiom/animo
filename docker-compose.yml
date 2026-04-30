@@ -1,0 +1,12 @@
+services:
+  animo:
+    build:
+      context: .
+    ports:
+      - "8080:8080"
+    environment:
+      ANIMO_CONFIG: /etc/animo/animo.toml
+      ANIMO_SERVER_HOST: 0.0.0.0
+    volumes:
+      - ./config/animo.local.toml:/etc/animo/animo.toml:ro
+      - ./var/models:/var/lib/animo/models:ro

@@ -5,3 +5,4 @@ var/models/
 var/audio/
 .env
 *.log
+lcov.info

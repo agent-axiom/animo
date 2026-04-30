@@ -1,0 +1,17 @@
+[package]
+name = "animo-inference"
+edition.workspace = true
+homepage.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+version.workspace = true
+
+[features]
+default = []
+real-tts = ["dep:sherpa-onnx"]
+
+[dependencies]
+animo-core.workspace = true
+sherpa-onnx = { workspace = true, optional = true }
+thiserror.workspace = true

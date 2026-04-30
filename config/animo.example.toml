@@ -1,0 +1,20 @@
+[server]
+host = "0.0.0.0"
+port = 8080
+shutdown_grace_period_ms = 30000
+
+[inference]
+models_dir = "/var/lib/animo/models"
+runtime_engine = "sherpa"
+default_voice = "en"
+num_threads = 2
+
+[limits]
+max_speech_requests = 8
+max_speech_inferences = 1
+max_input_chars = 4000
+max_sentence_chars = 500
+speech_inference_timeout_ms = 120000
+runtime_degrade_after_consecutive_failures = 3
+runtime_degraded_policy = "readiness_only"
+runtime_degraded_recovery_cooldown_ms = 30000

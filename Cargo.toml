@@ -1,0 +1,39 @@
+[workspace]
+members = [
+    "crates/animo",
+    "crates/animo-audio",
+    "crates/animo-core",
+    "crates/animo-inference",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+homepage = "https://github.com/agent-axiom/animo"
+license = "MIT"
+repository = "https://github.com/agent-axiom/animo"
+rust-version = "1.88"
+version = "0.1.0"
+
+[workspace.dependencies]
+animo-audio = { path = "crates/animo-audio", version = "0.1.0" }
+animo-core = { path = "crates/animo-core", version = "0.1.0" }
+animo-inference = { path = "crates/animo-inference", version = "0.1.0" }
+anyhow = "1.0.102"
+axum = { version = "0.8.9", features = ["json", "macros"] }
+bytes = "1.11.1"
+hound = "3.5.1"
+http-body-util = "0.1.3"
+hyper = "1.8.1"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+sherpa-onnx = "1.13.0"
+tempfile = "3.27.0"
+thiserror = "2.0.18"
+tokio = { version = "1.52.1", features = ["macros", "net", "rt-multi-thread", "signal", "sync", "time"] }
+toml = "1.0.4"
+tower = { version = "0.5.3", features = ["util"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter", "fmt"] }
+utoipa = "5.4.0"
+utoipa-swagger-ui = { version = "9.0.2", features = ["axum", "vendored"] }
